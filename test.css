@@ -1,0 +1,71 @@
+*{list-style:none; margin:0;padding: 0; text-decoration: none; }
+.logo{background-color: #F7FDFE;height: 80px}
+.logo div{max-width:1200px; margin: 0 auto;height: 80px }
+.logo div > a{margin-top:20px; color: grey; display: inline-block; font-size: 30px; font-weight: bold;}
+.nav-bar{float:right; width: 400px}
+.nav-bar > ul li{ float:left; text-decoration: none;}
+.nav-bar > ul li > a{color:grey; font-size: 15px; display: inline-block; font-weight: 100px; padding: 12px; display: inline-block; margin-top: 20px}
+.btn{cursor: pointer;border-radius: 30px; color: white; text-transform: uppercase; background-color:#87DFEE; border:none; padding: 10px 20px;margin-top: 22px;}
+
+.bg_img{background-image: url("../img/bg.jpg"); background-size: cover; background-position: center;}
+.bg_img article{width: 1200px; margin:0 auto;height: 600px; text-align: center; position: relative;}
+.bg_img article div{position: absolute;bottom: 20px}
+.bg_img article h3{font-weight: 120px;font-size: 50px; color:white; padding-top: 300px} 
+.bg_img article p{font-weight: 50px; font-size: 20px; color: white;}
+
+
+.about{background-color: #fff;color: #fff;}
+.about div{max-width: 1200px; height: 300px; margin: 0 auto}
+.about div > h3{text-align: center; padding-top: 10px;color:#0EBFDD;}
+.about div > p{color: #000; padding-top: 15px; line-height: 40px; font-size: 23px}
+
+
+.team{background-color:#0EBFDD;color: #fff;}
+.team div{height: 600px; margin: 0 auto; max-width: 1200px;position: relative;text-align: center;}
+.team div > h3{text-align: center;  color:white; font-size:50px}
+.team div > ul li{float:left; width: 32.33%; padding:5px}
+.team div > figure figcaption {text-align:center; }
+.team div h1{text-align:center; color:white; margin-top: 50px}
+.map{max-width:1200px; background-position: center; margin: 0 auto}
+
+/*.menu {}
+.menu { height:90px; max-width:1200px; margin: 0 auto;}
+.menu > ul li {float: left; }
+.menu > ul li a {color:#D7DEE4;}
+.menu > button {float:left; border:none;border-radius: 50%;width: 70px;height: 70px;}*/
+.clr{clear: both;}
+/*span {border-bottom: 2px solid white; height: 8px; width: 980px;display: inline-block;}*/
+
+footer{background-color: #45494D;}
+.menu { height:90px; max-width:1200px; margin: 0 auto;border-bottom: 1px solid #ccc;}
+.foot_menu {height:40px; max-width:1200px; margin: 0 auto;}
+.foot_menu > ul{float: right;}
+.foot_menu > ul li {float: left;padding:10px 15px;color: #73767A}
+.foot_menu > ul li:nth-child(5){padding-right: 0;}
+.foot_menu > ul li a {color:#73767A;}
+.clearfix:after {
+   content: " "; /* Older browser do not support empty content */
+   visibility: hidden;
+   display: block;
+   height: 0;
+   clear: both;
+}
+.clearfix:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+
+.links{float: left;}
+.links >li{float: left;padding: 30px 15px;}
+.links >li:nth-child(1){padding-left: 0;}
+.links >li >a{color: #fff; font-size: 15px; text-transform: capitalize;cursor: pointer;}
+
+.i-links{float: right;}
+.i-links >li{float: left;padding: 20px 15px;}
+.i-links >li:nth-child(5){padding-right: 0;}
+.i-links >li >a{color: #fff; font-size: 15px; text-transform: capitalize;cursor: pointer;border: 1px solid #FFF; display: inline-block;height: 40px; width: 40px;border-radius: 40px;text-align: center;}
+.i-links >li >a i{line-height: 2.5;}
+
+
